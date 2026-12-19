@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'"><title>Pickup Farm</title><meta name="description" content="A tiny low-poly livestock logistics yard."><link rel="stylesheet" href="farm.css">
+<main><canvas id="yard" aria-label="Interactive 3D farmyard"></canvas><div id="stars"></div>
+<header><span class="badge">CR INDUSTRIES · FIELD TEST</span><h1>Pickup Farm</h1><p>Unload the truck. Take your time.</p></header>
+<aside aria-label="Scene controls"><div class="buttons"><button id="clock" aria-pressed="false">Night</button><button id="auto" aria-pressed="false">Auto cycle</button><button id="reset">Reset view</button><button id="drive" aria-pressed="false">Drive forklift</button><button id="usb">USB controls</button></div><p>Drag to orbit · Scroll or pinch to zoom · WASD to pan</p></aside>
+<section id="drive-hud" hidden aria-label="Forklift controls">
+<div class="drive-head"><strong>FORKLIFT 01</strong><span id="drive-stats">0 / 7 unloaded · 0.0 km/h</span></div>
+<p id="drive-hint">Pull up to a stack on the truck.</p>
+<div class="drive-buttons"><button id="jobreset">Reset job</button></div>
+<small>W gas · S brake / hold to reverse · A/D steer · E/Q lift · C/Z tilt</small>
+<div class="touch-drive" aria-label="Touch driving controls">
+<button data-key="a" aria-label="Steer left">Left</button><button data-key="d" aria-label="Steer right">Right</button><button data-key="w">Gas</button><button data-key="s">Brake / Rev</button>
+<button data-key="e">Lift +</button><button data-key="q">Lift −</button><button data-key="c">Tilt +</button><button data-key="z">Tilt −</button>
+</div></section>
+<div id="notice" role="status">Opening the farmyard…</div>
+<footer><div class="manifest"><strong>Livestock bays</strong><span id="focus">Select an animal to take a closer look.</span></div><nav id="bays" aria-label="Livestock bays"></nav></footer>
+</main><script type="module" src="farm.js"></script></html>
